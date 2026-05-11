@@ -1,0 +1,21 @@
+# Environment — NEVER commit API keys
+.env
+*.env.local
+.env.*.local
+
+# Go build artifacts
+backend/server
+backend/*.exe
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
