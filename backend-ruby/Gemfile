@@ -1,0 +1,11 @@
+source 'https://rubygems.org'
+
+# [Go との対応] Go の go.mod に相当する（依存ライブラリの宣言ファイル）。
+# Go は標準ライブラリだけで HTTP サーバーを書けるが、
+# Ruby では Sinatra という軽量フレームワークを使う。
+
+ruby '>= 3.1'
+
+gem 'sinatra',      '~> 3.2'  # 軽量 HTTP サーバーフレームワーク
+gem 'puma',         '~> 6.0'  # マルチスレッド対応の本番用 Web サーバー
+gem 'json',         '~> 2.7'  # JSON パーサー（Ruby 標準添付だが明示的に宣言）
